@@ -1,0 +1,26 @@
+# Install-debian
+. Preparation
+Backup Data: Always back up important files before starting. 
+Download Debian: Get the correct ISO image from the official Debian website. 
+Create Bootable USB: Use software like Balena Etcher or Rufus to write the ISO to a USB drive. 
+2. Boot from USB & Start Installation
+Change Boot Order: Restart your computer and enter the BIOS/UEFI (usually by pressing F2, F12, DEL, or ESC) to set the USB drive as the first boot device. 
+Launch Installer: Boot from the USB and select "Graphical install" for an easier setup. 
+3. Initial Configuration (Installer Prompts)
+Language, Location, Keyboard: Select your preferences (e.g., English, your country, American English keyboard).
+Network: The installer will try to configure your network; you can usually skip the domain name.
+Hostname: Set a computer name (e.g., my-debian-pc).
+Root Password: Create a strong password for the superuser (root) or leave it blank to use sudo later (recommended for beginners).
+New User: Enter your full name, a username, and a password for your regular user account. 
+4. Disk Partitioning
+Guided Partitioning: For simplicity, select "Guided - use entire disk" and choose the target hard drive.
+Partition Scheme: Choose "All files in one partition" for beginners.
+Confirm: Review the changes and confirm to write them to the disk (this will erase data on the chosen drive). 
+5. Base System & Software Selection
+Package Manager: Skip configuring the package manager from a network mirror for now (select 'No'). 
+Desktop Environment: Select a desktop environment (like Cinnamon, GNOME, XFCE) and standard system utilities. 
+Install Software: Wait for the base system and selected software to install. 
+6. Finish Installation
+GRUB Bootloader: Install the GRUB bootloader to the main drive (e.g., /dev/sda). 
+Reboot: Remove the USB drive when prompted and reboot. 
+Login: Log in with your new username and password
